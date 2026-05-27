@@ -3,14 +3,17 @@ import type { HttpBindings } from "@hono/node-server";
 import { serveStatic } from "@hono/node-server/serve-static";
 import fs from "fs";
 import path from "path";
+import { fileURLToPath } from "url";
 
 type App = Hono<{ Bindings: HttpBindings }>;
 
 export function serveStaticFiles(app: App) {
+  const currentDir = path.dirname(fileURLToPath(import.meta.url));
+
   const possiblePaths = [
+    path.resolve(currentDir, "../dist/public"),
     path.resolve(process.cwd(), "dist/public"),
     path.resolve(process.cwd(), "../dist/public"),
-    path.resolve(__dirname || "", "../dist/public"),
     "/app/dist/public",
   ];
 
