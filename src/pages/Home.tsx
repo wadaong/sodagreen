@@ -87,15 +87,16 @@ export default function Home() {
             </p>
 
             {/* Lyric Card */}
+            
             <div className="relative bg-gradient-to-br from-emerald-50 to-teal-50 rounded-2xl p-5 mb-5 border border-emerald-100 text-left">
               <div className="absolute top-2 left-3 text-5xl text-amber-200/50 font-serif leading-none">"</div>
               <div className="relative z-10 pl-4">
                 <p className="text-emerald-800 text-sm leading-relaxed">
-                  我会有这样的梦<br />
-                  是因为你的<span className="text-amber-600 font-bold">温柔</span><br />
-                  是我最大的<span className="text-amber-600 font-bold">光荣</span>
+                  任凭时光你是多狠<br />
+                  我要我的<span className="text-amber-600 font-bold">选择</span><br />
+                  为了快乐<span className="text-amber-600 font-bold">抗争</span>
                 </p>
-                <p className="text-xs text-emerald-400 mt-2 text-right">——《近未来》· 苏打绿</p>
+                <p className="text-xs text-emerald-400 mt-2 text-right">——《狂热》· 苏打绿</p>
               </div>
             </div>
 
