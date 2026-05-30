@@ -87,16 +87,15 @@ export default function Home() {
             </p>
 
             {/* Lyric Card */}
-            
             <div className="relative bg-gradient-to-br from-emerald-50 to-teal-50 rounded-2xl p-5 mb-5 border border-emerald-100 text-left">
               <div className="absolute top-2 left-3 text-5xl text-amber-200/50 font-serif leading-none">"</div>
               <div className="relative z-10 pl-4">
                 <p className="text-emerald-800 text-sm leading-relaxed">
-                  任凭时光你是多狠<br />
-                  我要我的<span className="text-amber-600 font-bold">选择</span><br />
-                  为了快乐<span className="text-amber-600 font-bold">抗争</span>
+                  谁都没有权力能<span className="text-amber-600 font-bold">支配</span><br />
+                  我一生一趟忠於自己的<span className="text-amber-600 font-bold">表演</span><br />
+                  无论有多少清高的<span className="text-amber-600 font-bold">嘴</span>
                 </p>
-                <p className="text-xs text-emerald-400 mt-2 text-right">——《狂热》· 苏打绿</p>
+                <p className="text-xs text-emerald-400 mt-2 text-right">——《包围》· 苏打绿</p>
               </div>
             </div>
 

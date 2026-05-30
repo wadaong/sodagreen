@@ -8,6 +8,7 @@ import { fileURLToPath } from "url";
 type App = Hono<{ Bindings: HttpBindings }>;
 
 export function serveStaticFiles(app: App) {
+  // ESM compatible way to get current directory
   const currentDir = path.dirname(fileURLToPath(import.meta.url));
 
   const possiblePaths = [

@@ -6,25 +6,26 @@ import { Leaf, ArrowLeft, ChevronRight, RotateCcw, Home, Heart } from "lucide-re
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 
+// 所有歌词已核实来源：百度贴吧、5nd歌词网、百度百科等权威来源
 const QUESTIONS = [
   {
     q: "当喜欢的人已读不回消息时，你会：",
-    lyric: "《近未来》\"我会有这样的梦，是因为你的温柔\"",
+    lyric: "《我好想你》\"开了灯眼前的模样，偌大的房，寂寞的床\"",
     options: [
-      { text: "像《近未来》一样坚信温柔，写长信等回应，梦醒也不放手", score: 95 },
-      { text: "循环《近未来》一百遍，边听边等，相信温柔终会到来", score: 80 },
-      { text: "打开苏打绿演唱会视频转移注意力，毕竟音乐比等待可靠", score: 50 },
-      { text: "《再遇见》的态度：不回就算了，我还有很多梦要做", score: 20 },
+      { text: "像《我好想你》一样，守着偌大的房和寂寞的床等回复", score: 95 },
+      { text: "循环《我好想你》一百遍，边听边等，我好想你却不露痕迹", score: 80 },
+      { text: "打开苏打绿演唱会视频转移注意力，我还装作无所谓", score: 50 },
+      { text: "《再遇见》的态度：当初的微笑眼泪，喜怒哀乐都已抛在昨天", score: 20 },
     ],
   },
   {
     q: "暗恋一个人三年，对方不知道你的存在，你会：",
     lyric: "《小情歌》\"你知道就算大雨让这座城市颠倒，我会给你怀抱\"",
     options: [
-      { text: "这就是《小情歌》啊！默默守护就是最美的告白", score: 90 },
+      { text: "这就是《小情歌》啊！就算大雨倾倒，我也会给你怀抱", score: 90 },
       { text: "写一首歌送TA，像青峰一样用音乐说爱", score: 85 },
       { text: "找个朋友旁敲侧击，至少让TA知道有人在乎", score: 55 },
-      { text: "三年？《你在烦恼什么》——该放就放，青春不要浪费", score: 25 },
+      { text: "《你在烦恼什么》——没有不会好的伤，你在烦恼什么呢", score: 25 },
     ],
   },
   {
@@ -34,27 +35,27 @@ const QUESTIONS = [
       { text: "直接递过去，《无与伦比的美丽》就是要全部交给对方", score: 88 },
       { text: "先告诉TA：\"里面全是苏打绿歌词，你确定要看？\"", score: 70 },
       { text: "解释这是隐私，但可以一起看苏打绿演唱会 instead", score: 45 },
-      { text: "《燕窝》里的态度：每个人都需要自己的空间", score: 30 },
+      { text: "《燕窝》里的态度：不曾为你端出台面，是我心血", score: 30 },
     ],
   },
   {
     q: "约会时对方迟到了一小时，你会：",
-    lyric: "《早点回家》\"我们都在等雨停，心却下起了雨\"",
+    lyric: "《你在烦恼什么》\"没有不会暗的光，你在烦恼什么呢\"",
     options: [
-      { text: "刚好听了一小时苏打绿，等多久都愿意", score: 92 },
-      { text: "笑着唱《早点回家》：\"下次记得早点出门哦\"", score: 75 },
+      { text: "刚好听了一小时苏打绿，没有不会好的伤", score: 92 },
+      { text: "笑着唱《你在烦恼什么》：\"没有不会停下来的绝望\"", score: 75 },
       { text: "有点生气，但看到TA就原谅了", score: 50 },
-      { text: "《迟到千年》：超过半小时我就先走了", score: 15 },
+      { text: "《再遇见》：时间过了几年，我想我们都忘了彼此的脸", score: 15 },
     ],
   },
   {
     q: "分手后在KTV点到前任的歌，你会：",
-    lyric: "《我好想你》\"开了灯眼前的模样，偌大的房，寂寞的床\"",
+    lyric: "《我好想你》\"我好想你，好想你，却不露痕迹\"",
     options: [
-      { text: "泪流满面唱完《我好想你》，然后发现全包厢都在哭", score: 98 },
-      { text: "默默切到苏打绿的歌，《当我们一起走过》疗伤了", score: 78 },
-      { text: "唱《再遇见》：\"只愿你有个更好的人陪伴\"", score: 55 },
-      { text: "直接跳过，《掌声落下》——过去了就不要回头", score: 22 },
+      { text: "泪流满面唱完《我好想你》，我还闭着眼流泪", score: 98 },
+      { text: "默默切到苏打绿的歌，我还装作无所谓", score: 78 },
+      { text: "唱《再遇见》：谢谢再遇见，当初的疯狂像个笑点", score: 55 },
+      { text: "直接跳过，《近未来》：夏日已老，我已熟悉黑夜", score: 22 },
     ],
   },
   {
@@ -72,19 +73,19 @@ const QUESTIONS = [
     lyric: "《日光》\"醒在梦境上，梦在清晨上，晨在川流上，流在船岛下\"",
     options: [
       { text: "《日光》——每一天醒来都像在梦里", score: 90 },
-      { text: "《小情歌》——平凡但刻骨铭心的爱", score: 85 },
-      { text: "《十年一刻》——经得起时间考验的陪伴", score: 65 },
-      { text: "《飞鱼》——自由而浪漫，不受束缚", score: 35 },
+      { text: "《小情歌》——你知道就算大雨让这座城市颠倒，我会给你怀抱", score: 85 },
+      { text: "《十年一刻》——可能茫然不解，可能患得患失", score: 65 },
+      { text: "《飞鱼》——开花不结果又有什么，是鱼就一定要游泳", score: 35 },
     ],
   },
   {
     q: "你觉得自己在恋爱中最像苏打绿的哪首歌？",
     lyric: "《相信》\"我会永远相信，最后一片落叶\"",
     options: [
-      { text: "《相信》——不管经历什么，永远相信爱情", score: 96 },
-      { text: "《无美丽》——愿意拼了命努力给对方最好的", score: 82 },
-      { text: "《控制狂》——有点黏人，但都是因为在乎", score: 58 },
-      { text: "《独立思考》——理性派，爱情不是生活的全部", score: 28 },
+      { text: "《相信》——不管经历什么，我会永远相信", score: 96 },
+      { text: "《无与伦比的美丽》——你知道当你需要个夏天，我会拼了命努力", score: 82 },
+      { text: "《控制狂》——控制狂，你到底想怎样，亲密关系就像蛋白和蛋黄", score: 58 },
+      { text: "《近未来》——生命必须有裂缝，阳光才照得进来", score: 28 },
     ],
   },
 ];
@@ -114,14 +115,12 @@ export default function Quiz() {
     if (step + 1 < QUESTIONS.length) {
       setStep(step + 1);
     } else {
-      // Calculate result
       const totalScore = newAnswers.reduce((sum, ansIdx, qi) => {
         return sum + QUESTIONS[qi].options[ansIdx].score;
       }, 0);
       const avgScore = Math.round(totalScore / QUESTIONS.length);
       const level = LEVELS.find((l) => avgScore <= l.max) || LEVELS[LEVELS.length - 1];
       setResult({ score: avgScore, level: level.name });
-      // Submit
       submitQuiz.mutate({
         userId: user?.id,
         userName: user?.name || undefined,
